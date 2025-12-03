@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Leave History</title>
+        <%- include('../partials/common-styles') %>
+    </head>
+    <body>
+        <section class="py-5 bg-light min-vh-100">
+            <div class="container">
+                <div class="mb-4">
+                    <h1 class="fw-bold">Leave History</h1>
+                </div>
+
+                <div class="table-responsive">
+                    <table class="table table-bordered bg-white">
+                        <thead class="table-primary">
+                            <tr>
+                                <th>From</th>
+                                <th>To</th>
+                                <th>Reason</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <% if (findLeaves && findLeaves.length > 0) { %> <%
+                            findLeaves.forEach(leave => { %>
+                            <tr class="align-middle">
+                                <td><%= leave.from %></td>
+                                <td><%= leave.to %></td>
+                                <td><%= leave.reason %></td>
+                                <td>
+                                    <span
+                                        class="badge <%= leave.status === 'approved' ? 'bg-success' : leave.status === 'rejected' ? 'bg-danger' : 'bg-warning text-dark' %>"
+                                    >
+                                        <%= leave.status %>
+                                    </span>
+                                </td>
+                            </tr>
+                            <% }) %> <% } else { %>
+                            <tr>
+                                <td colspan="4" class="text-center text-muted">
+                                    No leave history found.
+                                </td>
+                            </tr>
+                            <% } %>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </body>
+</html>

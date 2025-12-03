@@ -1,0 +1,152 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html
+    xmlns="http://www.w3.org/1999/xhtml"
+    xmlns:v="urn:schemas-microsoft-com:vml"
+    xmlns:o="urn:schemas-microsoft-com:office:office"
+>
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1.0 "
+        />
+        <meta name="format-detection" content="telephone=no" />
+        <title>Leave Request Email</title>
+        <style type="text/css">
+            * {
+                margin: 0px;
+                padding: 0px;
+                box-sizing: border-box;
+            }
+            body {
+                font-family: sans-serif;
+                font-size: 15px;
+                line-height: 1.25;
+                font-weight: 400;
+                background-color: #fafafa;
+            }
+            .template-spacing {
+                height: 40px;
+            }
+            .template-wrapper {
+                width: 600px;
+                padding: 0px 15px;
+            }
+            .template-body {
+                background: #fff;
+                border: 1px solid #d9d9d9;
+                border-radius: 4px;
+                padding: 25px 0px;
+            }
+            .text-wrapper {
+                font-weight: 700;
+                font-size: 24px;
+                color: #404040;
+                padding: 0px 25px;
+            }
+            .thank-you-text {
+                font-size: 16px;
+                color: #404040;
+                padding: 20px 25px;
+            }
+            .leave-details span {
+                display: block;
+                margin-top: 10px;
+                font-size: 15px;
+            }
+            .leave-details span strong {
+                font-weight: 700;
+            }
+            .link-wrapper {
+                padding: 20px 25px;
+                text-align: center;
+            }
+            .link-wrapper a {
+                background: #56bfff;
+                border-radius: 3px;
+                padding: 11px 20px;
+                text-decoration: none;
+                font-weight: 400;
+                font-size: 14px;
+                color: #fff;
+                display: inline-block;
+            }
+            @media only screen and (max-width: 700px) {
+                .template-wrapper {
+                    width: 100%;
+                }
+                .text-wrapper,
+                .thank-you-text,
+                .link-wrapper {
+                    text-align: center;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <div class="template-spacing"></div>
+        <table style="width: 100%">
+            <tbody>
+                <tr>
+                    <td align="center">
+                        <table class="template-wrapper">
+                            <tbody>
+                                <tr>
+                                    <td class="template-body">
+                                        <table style="width: 100%">
+                                            <tr>
+                                                <td class="text-wrapper">
+                                                    Leave Monthly Summary
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        <div class="thank-you-text">
+                                            Hello <%= name %>,
+                                            <p
+                                                style="
+                                                    padding-top: 10px;
+                                                    font-weight: 700;
+                                                "
+                                            >
+                                                Here is your leave summary for
+                                                this month:
+                                            </p>
+                                            <div class="leave-details">
+                                                <span
+                                                    ><strong
+                                                        >Total Allowed Leaves:
+                                                    </strong>
+                                                    <%= total %></span
+                                                >
+                                                <span
+                                                    ><strong
+                                                        >Used Leaves:
+                                                    </strong>
+                                                    <%= used %></span
+                                                >
+                                                <span
+                                                    ><strong
+                                                        >Remaining Leaves: </strong
+                                                    ><%= remaining %></span
+                                                >
+                                            </div>
+                                            <p
+                                                style="
+                                                    padding-top: 20px;
+                                                    padding-bottom: 0px;
+                                                "
+                                            >
+                                                Have a productive month ahead!
+                                            </p>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </body>
+</html>

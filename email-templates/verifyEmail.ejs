@@ -1,0 +1,208 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html
+    xmlns="http://www.w3.org/1999/xhtml"
+    xmlns:v="urn:schemas-microsoft-com:vml"
+    xmlns:o="urn:schemas-microsoft-com:office:office"
+>
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1.0 "
+        />
+        <meta name="format-detection" content="telephone=no" />
+        <title>User Management Email Template</title>
+        <style type="text/css">
+            * {
+                margin: 0px;
+                padding: 0px;
+                box-sizing: border-box;
+            }
+            body {
+                font-family: sans-serif;
+                font-size: 15px;
+                line-height: 1.25;
+                font-weight: 400;
+                background-color: #fafafa;
+            }
+            .template-spacing {
+                height: 40px;
+            }
+            .template-wrapper {
+                width: 600px;
+                padding: 0px 15px;
+            }
+            .template-header {
+                padding-bottom: 20px;
+            }
+            .template-header span {
+                font-weight: 900;
+                font-size: 22px;
+                line-height: 1;
+                float: right;
+                padding: 13px 0px;
+            }
+            .template-wrapper .template-body {
+                background: #fff;
+                border: 1px solid #d9d9d9;
+                border-radius: 4px;
+                padding: 25px 0px;
+            }
+            .template-body .link-wrapper {
+                padding: 20px 25px;
+            }
+            .template-body .link-wrapper a {
+                background: #56bfff;
+                border-radius: 3px;
+                padding: 11px 12px;
+                text-decoration: none;
+                font-weight: 400;
+                font-size: 14px;
+                line-height: 1;
+                color: #fff;
+                display: inline-block;
+            }
+            .template-body .thank-you-text {
+                font-weight: 400;
+                font-size: 16px;
+                line-height: 1.375;
+                color: #404040;
+                padding: 0px 25px;
+            }
+            .template-footer p {
+                color: #8e8e8e;
+                font-weight: 400;
+                font-size: 14px;
+                line-height: 1;
+                text-align: center;
+                padding: 20px 0px;
+            }
+            .template-body .image-wrapper img {
+                border: 2px solid #e88a68;
+                border-radius: 50%;
+                object-fit: cover;
+                margin-right: 15px;
+            }
+            .template-body .text-wrapper {
+                font-weight: 700;
+                font-size: 24px;
+                color: #404040;
+            }
+            .project-table {
+                background: #f2f2f2;
+                margin: 20px 0px;
+                padding: 25px;
+            }
+            .project-name {
+                font-weight: 700;
+                font-size: 24px;
+                line-height: 1;
+                color: #404040;
+                padding-bottom: 5px;
+            }
+            .project-code {
+                font-weight: 400;
+                font-size: 14px;
+                line-height: 1;
+                color: #555555;
+            }
+            .template-body .separator {
+                width: 100%;
+                height: 1px;
+                background-color: #d9d9d9;
+                margin: 20px 0px;
+                display: block;
+            }
+            .template-body .project-info-wrapper {
+                width: 50%;
+            }
+            .template-body .project-info-heading {
+                font-weight: 900;
+                font-size: 13px;
+                line-height: 1;
+                text-transform: uppercase;
+                color: #404040;
+                padding-bottom: 5px;
+            }
+            .project-info-wrapper {
+                padding-bottom: 20px;
+            }
+            .project-info-wrapper .project-info-detail,
+            .project-info-wrapper .project-info-detail a {
+                font-weight: 400;
+                font-size: 16px;
+                line-height: 1.375;
+                color: #555555;
+            }
+            .project-info-wrapper .project-info-detail a {
+                color: #e88a68;
+                text-decoration: underline;
+            }
+            @media only screen and (max-width: 700px) {
+                .template-wrapper {
+                    width: 100%;
+                }
+                .template-body .text-wrapper,
+                .template-body .image-wrapper {
+                    width: 100%;
+                    display: block;
+                    text-align: center;
+                }
+                .template-body .image-wrapper {
+                    margin-bottom: 10px;
+                }
+                .template-body .link-wrapper,
+                .template-body .thank-you-text {
+                    text-align: center;
+                }
+                .template-body .project-info-wrapper {
+                    display: block;
+                    width: 100%;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <div class="template-spacing"></div>
+        <table style="width: 100%">
+            <tbody>
+                <tr>
+                    <td align="center">
+                        <table class="template-wrapper">
+                            <tbody>
+                                <tr>
+                                    <td class="template-body">
+                                        <table style="padding: 0px 25px">
+                                            <tr>
+                                                <td class="text-wrapper">
+                                                    Email Verification
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        <div
+                                            style="padding-top: 20px"
+                                            class="thank-you-text"
+                                        >
+                                            To complete your registration,
+                                            please verify your email address by
+                                            clicking the link below.
+                                        </div>
+                                        <div
+                                            style="padding-bottom: 0px"
+                                            class="link-wrapper"
+                                        >
+                                            <a href="<%= link %>">
+                                                Click here
+                                            </a>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </body>
+</html>
